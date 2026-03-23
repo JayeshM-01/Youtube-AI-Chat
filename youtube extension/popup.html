@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube RAG</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <div class="header">YouTube RAG</div>
+
+  <button id="loadBtn" class="load-btn">Load Video</button>
+
+  <div id="chat" class="chat"></div>
+
+  <div class="input-area">
+    <textarea
+      id="question"
+      placeholder="Ask something about this video..."
+      disabled
+    ></textarea>
+    <button id="askBtn" disabled>Ask</button>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

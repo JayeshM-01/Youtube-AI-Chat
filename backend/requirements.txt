@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+pydantic
+ollama
+youtube-transcript-api
+transformers 
+numpy
+python-multipart
